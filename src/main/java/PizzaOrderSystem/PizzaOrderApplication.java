@@ -1,4 +1,4 @@
-package com.example.pastorjavafx.pastor_javafxgui;
+package PizzaOrderSystem;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;

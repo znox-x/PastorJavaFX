@@ -1,4 +1,4 @@
-package com.example.pastorjavafx.pastor_javafxgui;
+package PizzaOrderSystem;
 
 import javafx.scene.control.Button;
 import javafx.scene.control.ComboBox;

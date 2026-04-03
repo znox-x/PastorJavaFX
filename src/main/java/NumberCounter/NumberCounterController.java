@@ -1,4 +1,4 @@
-package com.example.pastorjavafx.pastor_javafxgui;
+package NumberCounter;
 
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;

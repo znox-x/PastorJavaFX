@@ -1,6 +1,5 @@
-package com.example.pastorjavafx.pastor_javafxgui;
+package GeographyQuiz;
 
-import javafx.event.ActionEvent;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextField;

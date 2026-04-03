@@ -13,4 +13,10 @@ module com.example.pastorjavafx.pastor_javafxgui {
 
     opens com.example.pastorjavafx.pastor_javafxgui to javafx.fxml;
     exports com.example.pastorjavafx.pastor_javafxgui;
+    exports GeographyQuiz;
+    opens GeographyQuiz to javafx.fxml;
+    exports NumberCounter;
+    opens NumberCounter to javafx.fxml;
+    exports PizzaOrderSystem;
+    opens PizzaOrderSystem to javafx.fxml;
 }

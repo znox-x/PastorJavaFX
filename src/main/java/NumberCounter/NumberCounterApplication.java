@@ -1,4 +1,4 @@
-package com.example.pastorjavafx.pastor_javafxgui;
+package NumberCounter;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
